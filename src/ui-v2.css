@@ -98,7 +98,7 @@ dialog p{margin:var(--s-1) 0 var(--s-3)}
 /* visor */
 .viewer-top{padding:var(--s-2)}
 .viewer-nav{gap:var(--s-2);padding:var(--s-1) var(--s-2) calc(var(--s-2) + env(safe-area-inset-bottom))}
-.viewer-stage{padding:var(--s-1)}
+.viewer-stage{touch-action:pan-y pinch-zoom;padding:var(--s-1)}
 /* navegación inferior */
 .tabs,.tabs button{gap:var(--s-1)}.tabs{gap:var(--s-1)}
 @media(max-width:760px){.tabs{gap:var(--s-1)}.panel{padding:16px}.work-grid{gap:var(--s-2)}.gallery-card{padding:4px}.gallery-grid{gap:var(--s-1)}.page{padding-left:16px;padding-right:16px}}
